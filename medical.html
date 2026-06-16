@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical App — Doctor Booking · Marjan Gerami</title>
+  <meta name="description" content="Full UX case study: empathy mapping, personas, wireframing, and high-fidelity UI for a doctor-booking mobile app concept." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── Nav ── -->
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Marjan<span>.</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#contact" class="btn-sm">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav-mobile" aria-label="Mobile navigation">
+  <a href="index.html#work">Work</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#experience">Experience</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- ── Case Study Hero ── -->
+<header class="cs-hero">
+  <div class="container">
+    <a href="index.html" class="cs-back">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M13 8H3M7 12l-4-4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Back to work
+    </a>
+    <div class="cs-concept-badge">
+      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+        <circle cx="5" cy="5" r="4" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M5 3v2.5l1.5 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+      Concept · Self-initiated project
+    </div>
+    <h1>Medical App<br>Doctor Booking</h1>
+    <p class="lead">A full-process UX case study for a mobile health application — covering the complete design lifecycle from user research and ideation through to high-fidelity UI and interactive prototype.</p>
+    <div class="cs-meta">
+      <div class="cs-meta-item">
+        <p class="cs-meta-label">Role</p>
+        <p class="cs-meta-value">UX Research · UI Design</p>
+      </div>
+      <div class="cs-meta-item">
+        <p class="cs-meta-label">Tools</p>
+        <p class="cs-meta-value">Figma · FigJam</p>
+      </div>
+      <div class="cs-meta-item">
+        <p class="cs-meta-label">Type</p>
+        <p class="cs-meta-value">Concept / Personal</p>
+      </div>
+      <div class="cs-meta-item">
+        <p class="cs-meta-label">Platform</p>
+        <p class="cs-meta-value">iOS Mobile</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── Case Study Body ── -->
+<main class="cs-body">
+
+  <!-- Overview -->
+  <section class="cs-section fade-up">
+    <h2>Overview</h2>
+    <div class="divider"></div>
+    <p>
+      This project explores the end-to-end design of a doctor-booking mobile application aimed at users in Iran — where navigating healthcare can be overwhelming, especially for those with limited digital literacy or ongoing treatment needs. The goal was to design an experience that feels clear, trustworthy, and accessible.
+    </p>
+    <p>
+      Rather than jumping straight to screens, I started with research: understanding who the users are, what they feel, and where they get stuck. This case study walks through every step of that process.
+    </p>
+  </section>
+
+  <!-- Research: Affinity Map -->
+  <section class="cs-section fade-up">
+    <h2>Research — Affinity Map</h2>
+    <div class="divider"></div>
+    <p>
+      After gathering research insights, I used an <strong>Affinity Map</strong> in FigJam to cluster and organize findings — grouping related observations, pain points, and opportunities into meaningful patterns. The map is structured along a "Design Problem → Design Solution" axis, bridging what users experience today with where the design can take them.
+    </p>
+    <p>
+      This synthesis step turned scattered research data into actionable design directions, revealing the clearest opportunity areas to prioritize in the product.
+    </p>
+
+    <div class="artifact">
+      <img src="assets/medical/empathy-map.png"
+           alt="FigJam affinity map with colored sticky notes organized in columns spanning Design Problem to Design Solution"
+           loading="lazy" data-lightbox />
+      <div class="artifact-caption"><strong>Affinity Map</strong> — clustering research insights from problem space to solution opportunities (FigJam)</div>
+    </div>
+  </section>
+
+  <!-- Research: Persona -->
+  <section class="cs-section fade-up">
+    <h2>Research — Persona</h2>
+    <div class="divider"></div>
+    <p>
+      Based on the empathy mapping, I defined a primary persona representing the core user segment. She's a 55-year-old married woman living in Tehran — digitally cautious, on a fixed income, with ongoing treatment needs and a strong preference for a trusted, familiar doctor.
+    </p>
+    <p>
+      This persona kept design decisions grounded throughout the project: every flow and screen was evaluated against her goals, frustrations, and context.
+    </p>
+
+    <div class="artifact-grid">
+      <div class="artifact">
+        <img src="assets/medical/persona.png"
+             alt="User persona card showing demographics, goals, needs, and challenges for a 55-year-old Tehran patient"
+             loading="lazy" data-lightbox />
+        <div class="artifact-caption"><strong>Persona</strong> — primary user profile with demographics, goals, and pain points</div>
+      </div>
+      <div class="artifact">
+        <img src="assets/medical/segmentation.png"
+             alt="Audience segmentation diagram plotting users across axes like digital literacy, online experience, and financial sensitivity"
+             loading="lazy" data-lightbox />
+        <div class="artifact-caption"><strong>Audience Segmentation</strong> — mapping user traits across key behavioral dimensions</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ideation: Wireframes -->
+  <section class="cs-section fade-up">
+    <h2>Ideation — Wireframe Flow</h2>
+    <div class="divider"></div>
+    <p>
+      Before touching Figma, I sketched the core user flow by hand — iPhone-shaped wireframes photographed and arranged in FigJam to map the booking journey from entry through to confirmation.
+    </p>
+    <p>
+      Hand-drawing at this stage keeps the focus on flow and structure rather than aesthetics, making it faster to explore and discard ideas. The wireflow shows the primary path and key decision branches a user encounters when searching for and booking a doctor.
+    </p>
+
+    <div class="artifact">
+      <img src="assets/medical/wireframes.png"
+           alt="Hand-drawn wireframe flow showing multiple iPhone screens connected with arrows to map the doctor-booking user journey"
+           loading="lazy" data-lightbox />
+      <div class="artifact-caption"><strong>Wireframe Flow</strong> — hand-drawn sketches mapped as a connected user journey (FigJam)</div>
+    </div>
+  </section>
+
+  <!-- UI Design -->
+  <section class="cs-section fade-up">
+    <h2>UI Design — High Fidelity</h2>
+    <div class="divider"></div>
+    <p>
+      With the flow validated, I moved into high-fidelity visual design in Figma. The UI uses a clean blue-and-white palette with clear typographic hierarchy, doctor cards, specialty icons, and a prominent search bar — prioritizing scanability and reducing cognitive load for users who may not be digitally confident.
+    </p>
+    <p>
+      The home screen surfaces the most relevant content immediately: a recommended doctor, quick-access specialties, and the key action (book an appointment) without requiring deep navigation.
+    </p>
+
+    <div class="artifact">
+      <img src="assets/medical/ui-home.png"
+           alt="High-fidelity UI mockup showing the doctor-booking app home screen on a dark iPhone 13 Pro mockup — blue and white design with Persian interface"
+           loading="lazy" data-lightbox />
+      <div class="artifact-caption"><strong>High-Fidelity UI</strong> — home screen on iPhone 13 Pro mockup (Figma)</div>
+    </div>
+  </section>
+
+  <!-- Prototype -->
+  <section class="cs-section fade-up">
+    <h2>Prototype — Interactive Flow</h2>
+    <div class="divider"></div>
+    <p>
+      The final step was building an interactive prototype in Figma to simulate the real booking experience — transitions, tap targets, and all. The prototype was used to validate the flow and identify friction points before any further iteration.
+    </p>
+
+    <div class="artifact">
+      <video src="assets/medical/prototype.mp4"
+             autoplay loop muted playsinline
+             aria-label="Animated prototype showing the doctor-booking app interaction flow with screen transitions"
+             style="width:100%;height:auto;display:block;">
+        Your browser does not support the video tag.
+      </video>
+      <div class="artifact-caption"><strong>Interactive Prototype</strong> — animated flow demonstrating the full booking journey (Figma prototype)</div>
+    </div>
+  </section>
+
+  <!-- What I learned -->
+  <section class="cs-section fade-up">
+    <h2>Reflection</h2>
+    <div class="divider"></div>
+    <p>
+      This project reinforced how much the research phase shapes everything downstream. The persona's financial sensitivity, for example, directly influenced how pricing and consultation fees were surfaced — subtly, not as the first thing a user sees — a detail that only emerged because of the empathy mapping work.
+    </p>
+    <p>
+      Starting with hand-drawn wireflows also saved time: several structural decisions that would have been costly to undo in high-fidelity were caught and resolved in the sketch phase.
+    </p>
+  </section>
+
+  <!-- Navigation between cases -->
+  <div class="fade-up" style="border-top: 1px solid var(--border); padding-top: 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+    <a href="index.html#work" class="btn btn-ghost">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M13 8H3M7 12l-4-4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      All work
+    </a>
+    <a href="telecom.html" class="btn btn-primary">
+      Next: Telecom App
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+
+</main>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <p>© 2026 Marjan Gerami · Product Designer · Tehran, Iran</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <img src="" alt="" />
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
